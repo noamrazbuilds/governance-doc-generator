@@ -1,0 +1,79 @@
+{
+  "board_resolution": {
+    "company_name": "Acme Corp",
+    "resolution_date": "2026-03-01",
+    "resolution_text": "The Board hereby authorizes the Company to enter into a lease agreement for office space at 100 Innovation Drive, Suite 400, San Francisco, CA 94105, for a term of three (3) years at a monthly rent not to exceed $15,000.",
+    "approving_directors": ["Jane Smith", "Robert Chen", "Maria Garcia"],
+    "vote_for": 3,
+    "vote_against": 0,
+    "vote_abstain": 0
+  },
+  "written_consent": {
+    "company_name": "TechVentures Inc.",
+    "action_description": "The shareholders hereby approve the amendment to the Company's Certificate of Incorporation to increase the authorized shares of common stock from 10,000,000 to 20,000,000 shares.",
+    "consent_date": "2026-02-15",
+    "consenting_parties": ["Alpha Fund LP", "Beta Capital LLC", "Gamma Holdings Inc."],
+    "party_type": "shareholders"
+  },
+  "meeting_minutes": {
+    "company_name": "Pinnacle Solutions LLC",
+    "meeting_date": "2026-01-20",
+    "meeting_type": "board",
+    "location": "Virtual (Zoom)",
+    "attendees": ["David Park", "Sarah Johnson", "Michael Torres", "Emily Wang"],
+    "agenda_items": [
+      "Review and approval of Q4 2025 financial statements",
+      "Discussion of 2026 strategic plan",
+      "Officer compensation review"
+    ],
+    "resolutions": [
+      "RESOLVED, that the Q4 2025 financial statements are hereby approved.",
+      "RESOLVED, that the 2026 strategic plan is adopted as presented."
+    ],
+    "action_items": [
+      {
+        "description": "Prepare revised compensation proposal for next board meeting",
+        "assignee": "Sarah Johnson",
+        "due_date": "2026-02-15"
+      },
+      {
+        "description": "Circulate final 2026 budget to all directors",
+        "assignee": "David Park",
+        "due_date": "2026-02-01"
+      }
+    ]
+  },
+  "officer_letter": {
+    "company_name": "NovaTech Industries",
+    "officer_name": "Alexandra Rivera",
+    "title": "Chief Financial Officer",
+    "letter_type": "appointment",
+    "effective_date": "2026-04-01",
+    "additional_terms": "The appointment is subject to the standard terms of the Company's officer indemnification agreement, a copy of which will be provided for execution."
+  },
+  "stock_option_grant": {
+    "company_name": "Quantum Dynamics Corp",
+    "grantee_name": "James Mitchell",
+    "number_of_shares": 50000,
+    "exercise_price": 2.50,
+    "grant_date": "2026-03-01",
+    "vesting_schedule": "4-year vesting with 1-year cliff; 25% vests on the first anniversary, remainder vests monthly over 36 months",
+    "expiration_years": 10,
+    "plan_name": "2026 Equity Incentive Plan"
+  },
+  "compliance_certification": {
+    "entity_name": "GlobalServe Holdings Ltd.",
+    "jurisdiction": "Delaware",
+    "certification_period_start": "2025-01-01",
+    "certification_period_end": "2025-12-31",
+    "certifying_officer_name": "Patricia Nakamura",
+    "certifying_officer_title": "General Counsel",
+    "certification_items": [
+      "Annual report filed with the Secretary of State",
+      "Franchise tax paid in full",
+      "Registered agent designation current and accurate",
+      "Board meeting minutes maintained for all required meetings",
+      "All required state business licenses renewed"
+    ]
+  }
+}

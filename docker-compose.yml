@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - app-data:/app/data
+    environment:
+      - DATABASE_URL=sqlite:///data/governance.db
+
+  frontend:
+    build: .
+    command: streamlit run gdg_frontend/app.py --server.port 8501 --server.headless true --browser.gatherUsageStats false
+    ports:
+      - "8501:8501"
+    environment:
+      - GDG_API_URL=http://api:8000
+    depends_on:
+      - api
+
+volumes:
+  app-data:

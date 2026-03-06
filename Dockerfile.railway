@@ -1,0 +1,14 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY pyproject.toml .
+COPY gdg_app/ gdg_app/
+COPY gdg_frontend/ gdg_frontend/
+COPY railway_start.sh .
+
+RUN pip install --no-cache-dir . && \
+    chmod +x railway_start.sh && \
+    mkdir -p data/generated
+
+CMD ["./railway_start.sh"]
