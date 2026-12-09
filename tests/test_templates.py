@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from gdg_app.services.context_helpers import CONTEXT_BUILDERS
 from gdg_app.services.template_creator import TEMPLATE_CREATORS, create_all_templates
