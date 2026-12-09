@@ -12,7 +12,7 @@ from pathlib import Path
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Pt
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from gdg_app.config import settings
 
